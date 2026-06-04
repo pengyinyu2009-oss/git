@@ -1,0 +1,80 @@
+# macOS
+.DS_Store
+*.base
+
+# PDF (large)
+*.pdf
+
+# Obsidian cache
+.obsidian/workspace.json
+.obsidian/app.json
+.obsidian/plugins/*/data.json
+.obsidian/plugins/*/*.json
+.obsidian/cache/
+.obsidian/workspace/*.json
+
+# Claude/Codex cache
+.claude/cache/
+.claudian/sessions/
+
+# Binary and large files - 开关电源
+*.exe
+*.msi
+*.com
+*.rar
+*.zip
+*.7z
+*.tar
+*.gz
+*.iso
+*.dmg
+*.bin
+*.lib
+*.obj
+*.o
+*.a
+*.so
+*.dll
+*.sys
+*.lnk
+*.PC B
+*.PCB
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.ico
+*.ppt
+*.pptx
+*.doc
+*.docx
+*.xls
+*.xlsx
+# Keep .doc .ppt .xls in specific paths if needed, but exclude all for now
+*.cmd
+*.msi
+*.msi
+*.exe
+*.lib
+*.PC*
+*.EXE
+*.MSI
+*.ZIP
+*.RAR
+
+# Horizon cache
+Horizon/.cache/
+Horizon/__pycache__/
+*.pyc
+__pycache__/
+
+# Python/IDE
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+*.swp
+*.swo
+*~

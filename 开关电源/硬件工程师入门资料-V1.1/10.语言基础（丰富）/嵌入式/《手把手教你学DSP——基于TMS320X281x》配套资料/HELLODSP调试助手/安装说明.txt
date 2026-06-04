@@ -1,0 +1,5 @@
+HELLODSP调试助手运行需要.net framework3.5的支持，
+
+因此安装HELLODSP调试助手前，如果您的电脑没有安装
+
+.net framework3.5，还需要安装此程序。
